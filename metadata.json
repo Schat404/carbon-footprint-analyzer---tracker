@@ -1,0 +1,6 @@
+{
+  "name": "Carbon Footprint Analyzer & Tracker",
+  "description": "An AI-powered full-stack carbon footprint tracker. Scans utility bills, receipts, or lifestyle entries using Gemini OCR, calculates CO2 equivalents, and compiles personalized reduction challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
